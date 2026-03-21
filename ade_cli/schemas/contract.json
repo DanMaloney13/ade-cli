@@ -1,0 +1,69 @@
+{
+  "type": "object",
+  "properties": {
+    "contract_title": {
+      "type": "string",
+      "description": "Title or name of the contract"
+    },
+    "contract_type": {
+      "type": "string",
+      "description": "Type of contract (e.g., service agreement, NDA, lease)"
+    },
+    "effective_date": {
+      "type": "string",
+      "description": "Date the contract takes effect (YYYY-MM-DD)"
+    },
+    "expiration_date": {
+      "type": "string",
+      "description": "Date the contract expires (YYYY-MM-DD)"
+    },
+    "parties": {
+      "type": "array",
+      "description": "Parties involved in the contract",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Party name (person or organization)"
+          },
+          "role": {
+            "type": "string",
+            "description": "Role in the contract (e.g., Client, Provider, Landlord)"
+          },
+          "address": {
+            "type": "string",
+            "description": "Party address"
+          }
+        }
+      }
+    },
+    "total_value": {
+      "type": "number",
+      "description": "Total monetary value of the contract in dollars"
+    },
+    "payment_terms": {
+      "type": "string",
+      "description": "Payment schedule and terms"
+    },
+    "renewal_terms": {
+      "type": "string",
+      "description": "Auto-renewal or renewal conditions"
+    },
+    "termination_clause": {
+      "type": "string",
+      "description": "Summary of termination conditions"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Jurisdiction or governing law (e.g., State of California)"
+    },
+    "key_obligations": {
+      "type": "array",
+      "description": "Key obligations or deliverables",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

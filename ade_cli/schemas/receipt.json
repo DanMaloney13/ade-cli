@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "properties": {
+    "store_name": {
+      "type": "string",
+      "description": "Name of the store or business"
+    },
+    "store_address": {
+      "type": "string",
+      "description": "Store address"
+    },
+    "store_phone": {
+      "type": "string",
+      "description": "Store phone number"
+    },
+    "transaction_date": {
+      "type": "string",
+      "description": "Date of purchase (YYYY-MM-DD)"
+    },
+    "transaction_time": {
+      "type": "string",
+      "description": "Time of purchase (HH:MM)"
+    },
+    "items": {
+      "type": "array",
+      "description": "Purchased items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Item name"
+          },
+          "quantity": {
+            "type": "number",
+            "description": "Quantity purchased"
+          },
+          "price": {
+            "type": "number",
+            "description": "Item price in dollars"
+          }
+        }
+      }
+    },
+    "subtotal": {
+      "type": "number",
+      "description": "Subtotal before tax"
+    },
+    "tax": {
+      "type": "number",
+      "description": "Tax amount"
+    },
+    "total": {
+      "type": "number",
+      "description": "Total amount paid"
+    },
+    "payment_method": {
+      "type": "string",
+      "description": "Payment method (cash, credit card, etc.)"
+    },
+    "card_last_four": {
+      "type": "string",
+      "description": "Last four digits of card used"
+    }
+  }
+}

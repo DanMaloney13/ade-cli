@@ -1,0 +1,78 @@
+{
+  "type": "object",
+  "properties": {
+    "employee_name": {
+      "type": "string",
+      "description": "Full name of the employee"
+    },
+    "employee_id": {
+      "type": "string",
+      "description": "Employee ID number"
+    },
+    "employer_name": {
+      "type": "string",
+      "description": "Name of the employer or company"
+    },
+    "pay_period_start": {
+      "type": "string",
+      "description": "Start date of pay period (YYYY-MM-DD)"
+    },
+    "pay_period_end": {
+      "type": "string",
+      "description": "End date of pay period (YYYY-MM-DD)"
+    },
+    "pay_date": {
+      "type": "string",
+      "description": "Date of payment (YYYY-MM-DD)"
+    },
+    "gross_pay": {
+      "type": "number",
+      "description": "Total gross pay before deductions"
+    },
+    "federal_tax": {
+      "type": "number",
+      "description": "Federal income tax withheld"
+    },
+    "state_tax": {
+      "type": "number",
+      "description": "State income tax withheld"
+    },
+    "social_security": {
+      "type": "number",
+      "description": "Social Security tax withheld"
+    },
+    "medicare": {
+      "type": "number",
+      "description": "Medicare tax withheld"
+    },
+    "other_deductions": {
+      "type": "array",
+      "description": "Other deductions (401k, insurance, etc.)",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Deduction name"
+          },
+          "amount": {
+            "type": "number",
+            "description": "Deduction amount"
+          }
+        }
+      }
+    },
+    "net_pay": {
+      "type": "number",
+      "description": "Net pay (take-home amount)"
+    },
+    "ytd_gross": {
+      "type": "number",
+      "description": "Year-to-date gross earnings"
+    },
+    "ytd_net": {
+      "type": "number",
+      "description": "Year-to-date net earnings"
+    }
+  }
+}
